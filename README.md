@@ -30,4 +30,8 @@ A Python-based website email enumeration tool for extracting publicly available 
 - urllib
 - Regular Expressions (re)
 
+## Documentation
+
+For detailed usage instructions and command examples, see **USAGE.md**.
+
 ---
